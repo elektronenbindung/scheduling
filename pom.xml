@@ -19,7 +19,7 @@
         <javafx.version>27.0.1.1</javafx.version>
 
         <jgrapht.version>1.5.3</jgrapht.version>
-        <sods.version>1.10.1</sods.version>
+        <sods.version>1.10.3</sods.version>
 
         <!-- Plugin Versions -->
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
